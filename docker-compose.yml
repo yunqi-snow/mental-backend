@@ -1,0 +1,10 @@
+services:
+  mental-health-backend:
+    build: .
+    ports:
+      - "8090:8090"
+    env_file:
+      - ./configs/development.env
+    volumes:
+      - ./runtime:/app/runtime
+    restart: unless-stopped
